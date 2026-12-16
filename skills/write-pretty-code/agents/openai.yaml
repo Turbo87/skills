@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Pretty Code"
+  short_description: "Make code easier to read and shorter"
+  default_prompt: "Use $write-pretty-code to make this code easier to read and shorter without changing behavior."

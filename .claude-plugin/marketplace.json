@@ -1,0 +1,14 @@
+{
+  "name": "turbo87",
+  "description": "Turbo87's skills for coding agents",
+  "owner": {
+    "name": "Tobias Bieniek"
+  },
+  "plugins": [
+    {
+      "name": "turbo87",
+      "source": "./",
+      "description": "Turbo87's skills for coding agents"
+    }
+  ]
+}

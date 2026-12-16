@@ -1,0 +1,10 @@
+{
+  "name": "turbo87",
+  "description": "Turbo87's skills for coding agents",
+  "author": {
+    "name": "Tobias Bieniek",
+    "url": "https://github.com/Turbo87"
+  },
+  "repository": "https://github.com/Turbo87/skills",
+  "license": "MIT"
+}

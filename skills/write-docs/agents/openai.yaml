@@ -1,0 +1,4 @@
+interface:
+  display_name: "Write Docs"
+  short_description: "Write and review code comments and docs"
+  default_prompt: "Use $write-docs to write or review the doc comments and code comments in this code."
