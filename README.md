@@ -4,6 +4,7 @@ Skills for coding agents that support the [Agent Skills](https://agentskills.io)
 
 | Skill | Purpose |
 | --- | --- |
+| [`mobile-mode`](skills/mobile-mode/SKILL.md) | Keep replies short and easy to answer while you are on your phone. |
 | [`write-docs`](skills/write-docs/SKILL.md) | Write or review code comments, doc comments, and docstrings, from one comment up to a whole workspace. |
 | [`write-pretty-code`](skills/write-pretty-code/SKILL.md) | Make changed code easier to read and shorter without changing behavior. |
 

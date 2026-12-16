@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mobile Mode"
+  short_description: "Short replies and one-tap answers on a phone"
+  default_prompt: "Use $mobile-mode because I am replying from my phone."
