@@ -1,0 +1,4 @@
+interface:
+  display_name: "Attach GitHub Screenshots"
+  short_description: "Attach screenshots to PRs and issues with a fixed layout"
+  default_prompt: "Use $attach-github-screenshots to put these screenshots into the pull request."

@@ -4,6 +4,7 @@ Skills for coding agents that support the [Agent Skills](https://agentskills.io)
 
 | Skill | Purpose |
 | --- | --- |
+| [`attach-github-screenshots`](skills/attach-github-screenshots/SKILL.md) | Put screenshots into GitHub PRs, issues, and comments at a consistent size. |
 | [`mobile-mode`](skills/mobile-mode/SKILL.md) | Keep replies short and easy to answer while you are on your phone. |
 | [`pause-after-commit`](skills/pause-after-commit/SKILL.md) | Pause after each commit with a short summary, so that you can review before work continues. |
 | [`write-docs`](skills/write-docs/SKILL.md) | Write or review code comments, doc comments, and docstrings, from one comment up to a whole workspace. |
